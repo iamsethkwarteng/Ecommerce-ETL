@@ -1,0 +1,14 @@
+__pycache__
+*.pyc
+*.pyo
+.venv
+venv
+logs/
+output/
+.git
+.vscode
+.idea
+Dockerfile
+docker-compose.yaml
+.dockerignore
+.env

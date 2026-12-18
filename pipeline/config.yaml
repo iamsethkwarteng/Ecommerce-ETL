@@ -1,0 +1,25 @@
+data:
+  input_dir: "data"
+  input_file: "ecommerce_sales.csv"
+  output_dir: "output"
+
+
+logging:
+  level: "INFO"
+  log_dir: "logs"
+  log_file: "pipeline.log"
+
+
+cleaning:
+  min_quantity: 1
+  min_price: 0.01
+  required_columns:
+  - order_id
+  - product
+  - quantity
+  - unit_price
+
+
+pipeline:
+  retries: 3
+  retry_delay: 2
